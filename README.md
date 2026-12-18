@@ -2,7 +2,7 @@
 
 ## Hi, I'm Quentin
 
-I'm a Cloud & DevOps Engineer at Tyredating (Michelin Group), in Lyon. I work on the path from a developer's commit to production, and build the missing pieces when Gerrit, Jenkins or Kubernetes don't provide them.
+I'm a Cloud Infrastructure Engineer at Tyredating (Michelin Group), in Lyon. I work on the path from a developer's commit to production, and build the missing pieces when Gerrit, Jenkins or Kubernetes don't provide them.
 
 Most of my open source work starts as friction I see at work: a review tool that doesn't understand branches, a Jenkins setup that needs four steps to onboard a repository, a certificate manager missing the feature we need.
 
