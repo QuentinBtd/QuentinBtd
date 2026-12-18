@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" width="840" role="img" aria-labelledby="t">
+  <title id="t">Quentin Bertrand, platform engineer in Lyon. From commit to production, and the missing pieces in between. commit, Gerrit review, Jenkins build, FluxCD, Kubernetes.</title>
+  <!-- Colours and fonts mirror quentinbertrand.fr (dark theme). No webfont: GitHub blocks external resources in SVG. -->
+  <rect width="840" height="270" rx="6" fill="#080c13"/>
+  <rect x=".5" y=".5" width="839" height="269" rx="6" fill="none" stroke="#8ccfe0" stroke-opacity=".2"/>
+  <path d="M14 28V14h14M826 28V14h-14M14 242v14h14M826 242v14h-14" fill="none" stroke="#8ccfe0"/>
+
+  <g font-family="ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="13">
+    <rect x="40" y="36" width="282" height="26" rx="13" fill="#8ccfe0" fill-opacity=".08" stroke="#8ccfe0" stroke-opacity=".2"/>
+    <text x="181" y="54" text-anchor="middle" fill="#8ccfe0">Platform engineer · Lyon, France</text>
+
+    <g fill="#8ccfe0" fill-opacity=".06" stroke="#8ccfe0" stroke-opacity=".3">
+      <rect x="40" y="196" width="72" height="34"/>
+      <rect x="140" y="196" width="128" height="34"/>
+      <rect x="296" y="196" width="128" height="34"/>
+      <rect x="452" y="196" width="72" height="34"/>
+      <rect x="552" y="196" width="104" height="34"/>
+    </g>
+    <g fill="#e6edf3" text-anchor="middle">
+      <text x="76" y="218">commit</text>
+      <text x="204" y="218">Gerrit review</text>
+      <text x="360" y="218">Jenkins build</text>
+      <text x="488" y="218">FluxCD</text>
+      <text x="604" y="218">Kubernetes</text>
+    </g>
+    <g fill="#d9a45b" text-anchor="middle">
+      <text x="126" y="218">→</text>
+      <text x="282" y="218">→</text>
+      <text x="438" y="218">→</text>
+      <text x="538" y="218">→</text>
+    </g>
+  </g>
+
+  <g font-family="'Orbitron','Eurostile',system-ui,sans-serif" font-size="30" font-weight="700" fill="#ffffff">
+    <text x="40" y="112">From <tspan fill="#8ccfe0">commit to production</tspan>,</text>
+    <text x="40" y="154">and the missing pieces in between.</text>
+  </g>
+</svg>
