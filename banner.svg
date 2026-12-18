@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" width="840" role="img" aria-labelledby="t">
-  <title id="t">Quentin Bertrand, platform engineer in Lyon. From commit to production, and the missing pieces in between. commit, Gerrit review, Jenkins build, FluxCD, Kubernetes.</title>
+  <title id="t">Quentin Bertrand, Cloud Infrastructure Engineer in Lyon. From commit to production, and the missing pieces in between. commit, Gerrit review, Jenkins build, FluxCD, Kubernetes.</title>
   <!-- Colours and fonts mirror quentinbertrand.fr (dark theme). No webfont: GitHub blocks external resources in SVG. -->
   <rect width="840" height="270" rx="6" fill="#080c13"/>
   <rect x=".5" y=".5" width="839" height="269" rx="6" fill="none" stroke="#8ccfe0" stroke-opacity=".2"/>
   <path d="M14 28V14h14M826 28V14h-14M14 242v14h14M826 242v14h-14" fill="none" stroke="#8ccfe0"/>
 
   <g font-family="ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace" font-size="13">
-    <rect x="40" y="36" width="282" height="26" rx="13" fill="#8ccfe0" fill-opacity=".08" stroke="#8ccfe0" stroke-opacity=".2"/>
-    <text x="181" y="54" text-anchor="middle" fill="#8ccfe0">Platform engineer · Lyon, France</text>
+    <rect x="40" y="36" width="372" height="26" rx="13" fill="#8ccfe0" fill-opacity=".08" stroke="#8ccfe0" stroke-opacity=".2"/>
+    <text x="226" y="54" text-anchor="middle" fill="#8ccfe0">Cloud Infrastructure Engineer · Lyon, France</text>
 
     <g fill="#8ccfe0" fill-opacity=".06" stroke="#8ccfe0" stroke-opacity=".3">
       <rect x="40" y="196" width="72" height="34"/>

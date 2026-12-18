@@ -1,4 +1,4 @@
-<a href="https://quentinbertrand.fr"><img src="banner.svg" alt="Quentin Bertrand, platform engineer in Lyon. From commit to production, and the missing pieces in between." width="100%"></a>
+<a href="https://quentinbertrand.fr"><img src="banner.svg" alt="Quentin Bertrand, Cloud Infrastructure Engineer in Lyon. From commit to production, and the missing pieces in between." width="100%"></a>
 
 ## Hi, I'm Quentin
 
