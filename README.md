@@ -8,17 +8,6 @@ Most of my open source work starts as friction I see at work: a review tool that
 
 These days I want to spend more time on Kubernetes: more clusters, and the tooling to produce them the same way every time.
 
-## Projects
-
-| Project | Status | What it does |
-| --- | --- | --- |
-| [Gerrit Branch Review](https://github.com/QuentinBtd/gerrit-branch-review) | In production | A Gerrit plugin that lets you push an ordinary Git branch and still get Gerrit review. Built because our FluxCD sources track branches, and Gerrit only reviews Changes. |
-| [CertMate contributions](https://github.com/fabriziosalmi/certmate) | Upstream contribution | Fifteen merged pull requests to CertMate, the open source certificate manager, so my team could issue and renew certificates itself instead of filing requests. |
-| [Jenkins Repository Job Discovery](https://github.com/QuentinBtd/jenkins-repository-job-discovery-plugin) | Pre-release | A Jenkins plugin that discovers repositories declaring their own jobs in a YAML file and creates the folders and pipelines for them. No seed jobs, no Job DSL. |
-| [Gerrit Notification Center](https://github.com/QuentinBtd/gerrit-notification-center) | In production | A persistent notification inbox inside Gerrit, with history, saved items and per-user subscriptions. |
-
-More detail on each at [quentinbertrand.fr/projects](https://quentinbertrand.fr/projects/).
-
 ## How I build
 
 The ideas and the architecture decisions are mine, and I test the result myself, in the interface and on real systems. The code is written by AI coding agents, across several models and providers. I say so on every project, because I think how software gets built is part of what peers want to know.
